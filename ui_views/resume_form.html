@@ -1,0 +1,39 @@
+{% extends "base_layout.html" %}
+{% block content %}
+
+<div class="container">
+
+<h2>Create Resume</h2>
+
+<div class="card">
+
+<form action="/generate" method="post" enctype="multipart/form-data">
+
+<input type="hidden" name="template" value="{{ template }}">
+
+<input name="name" placeholder="Full Name">
+<input name="role" placeholder="Role">
+
+<textarea name="summary" placeholder="Professional Summary"></textarea>
+
+<input name="phone" placeholder="Phone">
+<input name="email" placeholder="Email">
+
+<textarea name="address" placeholder="Address"></textarea>
+<textarea name="education" placeholder="Education"></textarea>
+<textarea name="experience" placeholder="Experience"></textarea>
+<textarea name="skills" placeholder="Skills"></textarea>
+<textarea name="personal_skills" placeholder="Personal Skills"></textarea>
+<textarea name="interests" placeholder="Interests"></textarea>
+
+<input type="file" name="image">
+
+<button>Create Resume</button>
+
+</form>
+
+</div>
+
+</div>
+
+{% endblock %}

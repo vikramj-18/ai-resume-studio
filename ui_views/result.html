@@ -1,0 +1,23 @@
+{% extends "base_layout.html" %}
+{% block content %}
+
+<div class="container">
+
+<h2>Your ATS Score</h2>
+
+<div class="card">
+
+<div class="score">{{ score }}%</div>
+
+{% if score < 80 %}
+<p style="color:#ff7eb3;">Needs Improvement</p>
+<a href="/templates"><button>Build Better Resume</button></a>
+{% else %}
+<p style="color:lightgreen;">Great Resume</p>
+{% endif %}
+
+</div>
+
+</div>
+
+{% endblock %}

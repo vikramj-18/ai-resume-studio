@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {font-family:Segoe UI;margin:0;}
+.header {background:#1f4e79;color:white;padding:20px;}
+.container {display:flex;}
+.left {width:70%;padding:20px;}
+.right {width:30%;background:#2c5364;color:white;padding:20px;}
+img {width:100px;border-radius:50%;}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>{{ name }}</h1>
+<p>{{ role }}</p>
+</div>
+
+<div class="container">
+<div class="left">
+<h3>Experience</h3>
+<ul>{% for e in experience %}<li>{{ e }}</li>{% endfor %}</ul>
+
+<h3>Education</h3>
+<ul>{% for e in education %}<li>{{ e }}</li>{% endfor %}</ul>
+</div>
+
+<div class="right">
+<img src="{{ image_path }}">
+<p>{{ phone }}</p>
+<p>{{ email }}</p>
+<p>{{ address }}</p>
+</div>
+</div>
+
+</body>
+</html>

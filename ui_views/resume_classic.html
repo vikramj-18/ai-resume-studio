@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {font-family:Arial;margin:20px;}
+h1 {text-align:center;}
+.section {margin-bottom:20px;}
+</style>
+</head>
+
+<body>
+
+<h1>{{ name }}</h1>
+<p style="text-align:center;">{{ role }}</p>
+
+<div class="section">
+<h3>Contact</h3>
+<p>{{ phone }} | {{ email }}</p>
+<p>{{ address }}</p>
+</div>
+
+<div class="section">
+<h3>Summary</h3>
+<p>{{ summary }}</p>
+</div>
+
+<div class="section">
+<h3>Experience</h3>
+<ul>{% for e in experience %}<li>{{ e }}</li>{% endfor %}</ul>
+</div>
+
+<div class="section">
+<h3>Education</h3>
+<ul>{% for e in education %}<li>{{ e }}</li>{% endfor %}</ul>
+</div>
+
+<div class="section">
+<h3>Skills</h3>
+<ul>{% for s in skills %}<li>{{ s }}</li>{% endfor %}</ul>
+</div>
+
+</body>
+</html>
